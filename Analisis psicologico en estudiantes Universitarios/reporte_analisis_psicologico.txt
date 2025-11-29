@@ -1,0 +1,13 @@
+REPORTE DE ANÁLISIS PSICOLÓGICO - ESTUDIANTES UNIVERSITARIOS
+============================================================
+
+RESUMEN EJECUTIVO:
+• Muestra total: 556 estudiantes
+• Porcentaje en riesgo psicológico: 39.9 %
+• Ansiedad promedio: 0 
+• Depresión promedio: 0 
+• Estrés académico promedio: 0 
+
+VARIABLES SIGNIFICATIVAS - REGRESIÓN LINEAL:
+
+VARIABLES SIGNIFICATIVAS - MODELO GLM:
